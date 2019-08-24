@@ -44,4 +44,4 @@ Creating a Pull Request
 
 Issue Creation
 
-https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/Issue%20Creation.png
+![](https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/Issue%20Creation.png)
