@@ -10,6 +10,6 @@ We have a overview of syllabus and policies of class like grading,attendance., e
 
 Then we discussed regarding the tools that we will use in the class going ahead. Followed by ICP.
 
-Documented all the changes done , please find the below doc for the same.
+Documented all the tasks done , please find the below link for the same.
 
 [Documentation](https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Web%20Class%201%20Documentation.docx)
