@@ -10,6 +10,38 @@ We have a overview of syllabus and policies of class like grading,attendance., e
 
 Then we discussed regarding the tools that we will use in the class going ahead. Followed by ICP.
 
-Documented all the tasks done , please find the below link for the same.
+**Installed WebStorm **
 
-[Documentation](https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Web%20Class%201%20Documentation.docx)
+![Webstrom Installation](https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/WebStorm%20installed.png)
+
+**Created Directories in local GitHub**
+
+![Directory Creation](https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/Created%20Directories%20in%20local%20GitHub.png)
+
+Added index.html file in source directory
+
+![](https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/Added%20index.html%20file%20in%20source%20directory.png)
+
+Files are committed to Git Repository 
+
+![](https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/Files%20are%20committed%20to%20Git%20Repository.png)
+
+Readme file
+
+![](https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/Readme%20file.png)
+
+Forked a sample angular repository
+
+https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/Forked%20a%20sample%20angular%20repository.png
+
+Created a Branch Aditya_Develop
+
+![](https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/Created%20a%20Branch%20Aditya_Develop.png)
+
+Creating a Pull Request
+
+![](https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/Creating%20a%20Pull%20Request.png)
+
+Issue Creation
+
+https://github.com/AdityaVelugula/WebMobile-2019Fall/blob/master/Documentation/Document%20Pictures/Issue%20Creation.png
